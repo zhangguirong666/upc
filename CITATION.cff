@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this methodological pseudocode, please cite the associated paper."
+title: "UPC-B Methodological Pseudocode and Reproducibility Protocol"
+type: software
+authors:
+  - family-names: "Zhang"
+    given-names: "Guirong"
+    orcid: "https://orcid.org/REPLACE_ME"
+repository-code: "https://github.com/zhangguirong666/REPLACE_ME"
+url: "https://github.com/zhangguirong666/REPLACE_ME"
+version: "0.1.0"
+date-released: "2026-08-02"
+license: "LicenseRef-Academic-Review-Only"
+preferred-citation:
+  type: article
+  title: "REPLACE_ME_WITH_PAPER_TITLE"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Guirong"
+  journal: "REPLACE_ME"
+  year: 2026
+  doi: "REPLACE_ME"

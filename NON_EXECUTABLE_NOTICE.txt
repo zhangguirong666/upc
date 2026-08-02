@@ -1,0 +1,2 @@
+THIS REPOSITORY CONTAINS NON-EXECUTABLE PSEUDOCODE ONLY.
+No executable source code, font files, trained weights, or learned codebook centroids are included.

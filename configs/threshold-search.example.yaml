@@ -1,0 +1,19 @@
+threshold_search:
+  binary_threshold: ["REPORT_CANDIDATES"]
+  minimum_component_area: ["REPORT_CANDIDATES"]
+  maximum_gap_distance: ["REPORT_CANDIDATES"]
+  direction_similarity: ["REPORT_CANDIDATES"]
+  minimum_foreground_support: ["REPORT_CANDIDATES"]
+  maximum_spur_length: ["REPORT_CANDIDATES"]
+  duplicate_trace_separation: ["REPORT_CANDIDATES"]
+  output_probability_threshold: ["REPORT_CANDIDATES"]
+
+selection:
+  data_split: "VALIDATION_ONLY"
+  manually_audited_subset: "REPORT_SAMPLE_COUNT_AND_SAMPLING_RULE"
+  primary_metric: "REPORT_COMPOSITE_SCORE"
+  tie_breakers:
+    - lower_topology_failure
+    - fewer_repairs
+    - lower_preprocessing_time
+  test_set_retuning_allowed: false

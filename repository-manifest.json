@@ -1,0 +1,17 @@
+{
+  "repository_name": "upc-b-methodological-pseudocode",
+  "version": "0.1.0",
+  "generated_date": "2026-08-02",
+  "repository_type": "non-executable methodological pseudocode",
+  "contains_executable_source_code": false,
+  "contains_font_files": false,
+  "contains_model_weights": false,
+  "contains_codebook_centroids": false,
+  "model_seeds": [
+    42,
+    123,
+    2024
+  ],
+  "default_codebook_size": 4096,
+  "default_anchor_grid_size": 32
+}

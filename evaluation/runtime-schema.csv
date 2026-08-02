@@ -1,0 +1,2 @@
+﻿model,mode,precision,batch_size,warmup_iterations,measured_iterations,include_preprocessing,include_transfer,include_postprocessing,mean_ms,std_ms,median_ms,p95_ms,throughput_samples_per_second,gpu,cpu,software_environment_id
+SCHEMA_ONLY,,,,,,,,,,,,,,,,

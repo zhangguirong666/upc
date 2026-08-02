@@ -1,0 +1,55 @@
+experiment:
+  name: "REPLACE_WITH_EXPERIMENT_NAME"
+  seeds: [42, 123, 2024]
+  deterministic: true
+
+data:
+  unicode_file: "../metadata_templates/selected_unicode_template.csv"
+  family_split_file: "../metadata_templates/font_family_split_template.csv"
+  maximum_pathlets: "REPORT_ACTUAL_VALUE"
+  target_resolution: ["REPORT_HEIGHT", "REPORT_WIDTH"]
+  training_batch_size: "REPORT_ACTUAL_VALUE"
+  evaluation_batch_size: "REPORT_ACTUAL_VALUE"
+  model_only_latency_batch_sizes: [1, "REPORT_THROUGHPUT_BATCH"]
+  num_workers: "REPORT_ACTUAL_VALUE"
+  pin_memory: "REPORT_TRUE_OR_FALSE"
+
+upc:
+  codebook_size: 4096
+  anchor_grid_size: 32
+  include_token: true
+  include_start_anchor: true
+  include_end_anchor: true
+  include_center_anchor: true
+  canonical_direction: "SCRIPT_INDEPENDENT_SPATIAL_RULE"
+
+model:
+  decoder_type: "TRANSFORMER_OR_BASELINE"
+  hidden_dimension: "REPORT_ACTUAL_VALUE"
+  number_of_layers: "REPORT_ACTUAL_VALUE"
+  number_of_heads: "REPORT_ACTUAL_VALUE"
+  feedforward_dimension: "REPORT_ACTUAL_VALUE"
+  dropout: "REPORT_ACTUAL_VALUE"
+
+training:
+  epochs: "REPORT_ACTUAL_VALUE"
+  optimizer: "REPORT_ACTUAL_VALUE"
+  learning_rate: "REPORT_ACTUAL_VALUE"
+  weight_decay: "REPORT_ACTUAL_VALUE"
+  gradient_accumulation_steps: "REPORT_ACTUAL_VALUE"
+  early_stopping_patience: "REPORT_ACTUAL_VALUE"
+
+precision:
+  training: "FP32_OR_MIXED_PRECISION"
+  validation: "REPORT_ACTUAL_VALUE"
+  final_quality_evaluation: "FP32_RECOMMENDED"
+  runtime_benchmark: ["FP32", "OPTIONAL_MIXED_PRECISION"]
+
+codebook:
+  algorithm: "KMEANS"
+  size: 4096
+  seed: 42
+  initialization: "REPORT_ACTUAL_VALUE"
+  restart_count: "REPORT_ACTUAL_VALUE"
+  maximum_iterations: "REPORT_ACTUAL_VALUE"
+  fit_split: "TRAIN_FAMILIES_ONLY"

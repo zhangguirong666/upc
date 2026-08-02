@@ -1,0 +1,33 @@
+hardware:
+  gpu: "REPORT_EXACT_GPU_MODEL"
+  cpu: "REPORT_EXACT_CPU_MODEL"
+  memory: "REPORT_SYSTEM_MEMORY"
+  operating_system: "REPORT_OS"
+
+model_only:
+  include_preprocessing: false
+  include_cpu_to_gpu_transfer: false
+  include_postprocessing: false
+  warmup_iterations: "REPORT_ACTUAL_VALUE"
+  measured_iterations: "REPORT_ACTUAL_VALUE"
+  batch_sizes: [1, "REPORT_THROUGHPUT_BATCH"]
+  synchronization: true
+
+end_to_end:
+  include_font_io: true
+  include_shaping: true
+  include_rendering: true
+  include_thinning: true
+  include_repair: true
+  include_upcb_encoding: true
+  include_cpu_to_gpu_transfer: true
+  include_model_inference: true
+  include_postprocessing: true
+  batch_size: 1
+
+reported_statistics:
+  - mean
+  - standard_deviation
+  - median
+  - percentile_95
+  - throughput

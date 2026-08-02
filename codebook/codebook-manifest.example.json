@@ -1,0 +1,16 @@
+{
+  "codebook_name": "REPLACE",
+  "version": "REPLACE",
+  "algorithm": "KMeans",
+  "K": 4096,
+  "feature_schema_id": "REPLACE",
+  "normalization_schema_id": "REPLACE",
+  "fit_split": "training_families_only",
+  "random_seed": 42,
+  "initialization": "REPLACE",
+  "restart_count": "REPLACE",
+  "maximum_iterations": "REPLACE",
+  "training_sample_manifest_hash": "REPLACE",
+  "centroids_released": false,
+  "notes": "Learned centroid arrays are not included in this pseudocode package."
+}

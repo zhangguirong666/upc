@@ -1,0 +1,2 @@
+﻿font_id,font_family,font_subfamily,font_file,source_organization,source_url,acquisition_date,license_name,license_url,license_file,sha256,redistribution_allowed,notes
+EXAMPLE_FONT_001,REPLACE,Regular,REPLACE.ttf,REPLACE,REPLACE,YYYY-MM-DD,REPLACE,REPLACE,REPLACE,REPLACE_HASH,false,Do not redistribute unless license permits

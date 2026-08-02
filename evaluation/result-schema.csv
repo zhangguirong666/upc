@@ -1,0 +1,2 @@
+﻿model,model_variant,seed,font_id,family_id,unicode,script,split,pathlet_count,dice,iou,cldice,chamfer_distance,component_error,endpoint_precision,endpoint_recall,endpoint_f1,branchpoint_precision,branchpoint_recall,branchpoint_f1,cycle_rank_error,exact_topology_match,preprocessing_time_ms,transfer_time_ms,inference_time_ms,end_to_end_time_ms,precision,batch_size
+SCHEMA_ONLY,,,,,,,,,,,,,,,,,,,,,,,,,,,

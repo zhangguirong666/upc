@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.md text diff=markdown
+*.csv text
+*.json text
+*.yaml text
+*.yml text
+*.cff text

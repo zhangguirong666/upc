@@ -1,0 +1,2 @@
+﻿candidate_id,binary_threshold,minimum_component_area,maximum_gap_distance,direction_similarity,minimum_foreground_support,maximum_spur_length,output_threshold,mean_dice,mean_cldice,exact_topology_match,endpoint_f1,branchpoint_f1,repair_rate,failure_rate,preprocessing_time_ms,selection_score,selected
+SCHEMA_ONLY,,,,,,,,,,,,,,,,,

@@ -1,0 +1,5 @@
+family_split_seed: REPORT_ACTUAL_VALUE
+codebook_seed: 42
+model_seeds: 42, 123, 2024
+data_loader_seed_policy: REPORT_ACTUAL_POLICY
+augmentation_seed_policy: REPORT_ACTUAL_POLICY
