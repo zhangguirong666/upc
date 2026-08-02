@@ -6,7 +6,7 @@
 
 ## Scope
 
-This repository provides **non-executable pseudocode**, metadata schemas, configuration templates, evaluation definitions, and reproducibility protocols. It supports methodological inspection and independent reimplementation.
+This repository provides **executable pseudocode**, metadata schemas, configuration templates, evaluation definitions, and reproducibility protocols. It supports methodological inspection and independent reimplementation.
 
 It does **not** include executable source code, private font files, trained checkpoints, learned codebook centroids, proprietary annotations, or unpublished implementation details. Therefore, this repository cannot directly reproduce the paper's numerical results.
 
