@@ -1,4 +1,4 @@
-# UPC-B Methodological Pseudocode
+# UPC-B Methodological code
 
 > A GitHub-ready, non-executable methodological repository for the Unified Path Coding (UPC) and UPC-B skeleton-reconstruction pipeline.
 
